@@ -4,7 +4,7 @@ import (
 	"iter"
 	"slices"
 
-	"github.com/Mishka-Squat/gamemath/vector2"
+	"gamemath/vector2"
 	"github.com/Mishka-Squat/heap"
 )
 

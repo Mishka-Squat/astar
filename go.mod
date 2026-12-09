@@ -2,10 +2,7 @@ module github.com/Mishka-Squat/astar
 
 go 1.27
 
-require (
-	github.com/Mishka-Squat/gamemath v0.1.1
-	github.com/Mishka-Squat/heap v0.0.0-20260410153338-e5b0f49cfd4d
-)
+require github.com/Mishka-Squat/heap v0.0.0-20260410153338-e5b0f49cfd4d
 
 require (
 	github.com/Mishka-Squat/goex v0.1.1 // indirect
