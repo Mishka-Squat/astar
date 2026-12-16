@@ -1,7 +1,3 @@
-github.com/Mishka-Squat/gamemath v0.1.1 h1:DW+GZwONmmPmMP9i2IwBvVMGrXBJkFNPOfNxcgx3TmA=
-github.com/Mishka-Squat/gamemath v0.1.1/go.mod h1:Uqe6QUbIlYXAwWUPJzAeSE2ug5MdXaZH+SORQlcC2Wk=
-github.com/Mishka-Squat/goex v0.1.1 h1:7gMJFsHaPBr/6eVPt+d5MmRfV+jRRpzMkieg2mPNMD8=
-github.com/Mishka-Squat/goex v0.1.1/go.mod h1:Q5XPU/eWhTu/Efmp9yqmGXppuEs1QXYlj64BRZpgsGQ=
 github.com/Mishka-Squat/heap v0.0.0-20260410153338-e5b0f49cfd4d h1:SAa3WpRVx45s5fP2ztmWxui8iC8vBo8nWMpmf1RIwR0=
 github.com/Mishka-Squat/heap v0.0.0-20260410153338-e5b0f49cfd4d/go.mod h1:M1giJbehhEZ6kR6gamQEna2nmG9QYn3XP1RQBvyE9hM=
 github.com/chewxy/math32 v1.11.2 h1:IufN08Zwr1NKuWfY+4Tz55BcwKmyKKNdOP7KtumehnM=
